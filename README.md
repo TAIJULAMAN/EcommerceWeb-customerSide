@@ -39,12 +39,18 @@
 
 <!-- Live Demo & CTA Links -->
 <p align="center">
+  <a href="https://www.globalpathliquidators.com/"><b>Explore Live</b></a> &nbsp;•&nbsp;
   <a href="#core-features"><b>Core Features</b></a> &nbsp;•&nbsp;
   <a href="#architecture"><b>Architecture</b></a> &nbsp;•&nbsp;
   <a href="#project-structure"><b>Project Structure</b></a> &nbsp;•&nbsp;
   <a href="https://github.com/TAIJULAMAN/EcommerceWeb-customerSide/issues"><b>Report Bug</b></a> &nbsp;•&nbsp;
   <a href="https://github.com/TAIJULAMAN/EcommerceWeb-customerSide/issues"><b>Request Feature</b></a>
 </p>
+
+<br />
+
+<!-- Hero Banner Graphic -->
+<img src="./public/hero.jpg" alt="Global Path Liquidators Platform Overview" width="100%" />
 
 </div>
 
@@ -54,7 +60,7 @@
 
 - [ Title & Value Proposition](#overview)
 - [ Tech Stack Badges](#tech-stack)
-- [ Platform & CTA Links](#cta-links)
+- [ Live Demo & CTA Links](#cta-links)
 - [ Core Features & Storefronts](#core-features)
   - [ Day-Wise Bin Store & Flat-Rate Drops](#bin-store)
   - [ Real-Time Auctions & Competitive Bidding](#real-time-auctions)
@@ -153,15 +159,15 @@ The customer-side application leverages React 18 with TypeScript, modular RTK Qu
 
 ### Storefront & Buyer Capability Matrix
 
-| Storefront & Platform Domain | Guest Visitor | Registered Buyer | Auction Bidder | Member Subscriber |
-| :--- | :---: | :---: | :---: | :---: |
-| **Bin Store & Daily Drops** | Browse Only | Full Access | Full Access | Full Access |
-| **Pallets, Cases & Truckloads** | View Listings | Full Access | Full Access | Full Access |
-| **Manifest & XLS Inspection** | View Summary | Full Access | Full Access | Full Access |
-| **Live Auctions & Bidding** | View Only | Place Bids | Track & Win | Priority Access |
-| **Cart, Orders & Checkout** | ❌ | Full Access | Bid Checkout | Full Access |
-| **Dashboard, Tickets & Chat** | ❌ | Full Access | Full Access | Full Access |
-| **Referrals & Subscriptions** | View Plans | Manage Plan | Manage Plan | Full Benefits |
+| Storefront & Platform Domain    | Guest Visitor | Registered Buyer | Auction Bidder | Member Subscriber |
+| :------------------------------ | :-----------: | :--------------: | :------------: | :---------------: |
+| **Bin Store & Daily Drops**     |  Browse Only  |   Full Access    |  Full Access   |    Full Access    |
+| **Pallets, Cases & Truckloads** | View Listings |   Full Access    |  Full Access   |    Full Access    |
+| **Manifest & XLS Inspection**   | View Summary  |   Full Access    |  Full Access   |    Full Access    |
+| **Live Auctions & Bidding**     |   View Only   |    Place Bids    |  Track & Win   |  Priority Access  |
+| **Cart, Orders & Checkout**     |      ❌       |   Full Access    |  Bid Checkout  |    Full Access    |
+| **Dashboard, Tickets & Chat**   |      ❌       |   Full Access    |  Full Access   |    Full Access    |
+| **Referrals & Subscriptions**   |  View Plans   |   Manage Plan    |  Manage Plan   |   Full Benefits   |
 
 ---
 
@@ -172,6 +178,7 @@ The customer-side application leverages React 18 with TypeScript, modular RTK Qu
 ```plaintext
 EcommerceWeb-customerSide/
 ├── public/                             # Static assets, manifests, logo variants & SPA redirects
+│   ├── hero.jpg                        # Storefront landing showcase banner
 │   ├── logo-dark.png                   # Transparent dark logo for light mode README
 │   ├── logo-white.png                  # Transparent white logo for dark mode README
 │   ├── index.html                      # Application HTML shell (Global Path Liquidators)
